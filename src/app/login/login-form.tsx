@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Loader2, Mail, TriangleAlert } from "lucide-react";
@@ -293,6 +294,11 @@ export default function LoginForm({
         </Card>
         <p className="mt-5 text-center text-[12px] text-sf-muted">
           メールに届いた6桁のコードで本人確認します。パスワードは不要です。
+        </p>
+        <p className="mt-3 text-center text-[12px]">
+          <Link href="/demo" className="text-sf-accent underline underline-offset-2">
+            ログインせずにデモ画面を見る
+          </Link>
         </p>
       </div>
     </main>
